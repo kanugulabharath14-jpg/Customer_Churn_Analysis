@@ -1,0 +1,19 @@
+CUSTOMER CHURN ANALYSIS SUMMARY
+Number of records: 7043
+Number of columns: 21
+Missing cells: 11
+Duplicate rows: 0
+Overall churn rate: 26.54%
+
+Churn rate by contract type:
+- Month-to-month: 42.71%
+- One year: 11.27%
+- Two year: 2.83%
+
+Average tenure and monthly charges by churn status:
+       tenure  MonthlyCharges
+Churn                        
+No      37.57           61.27
+Yes     17.98           74.44
+
+Interpretation: These results show associations in this dataset; they do not prove causation.
